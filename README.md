@@ -75,8 +75,6 @@ python build.py --original "C:\path\to\IMGTool.exe" --out dist
 ├── requirements.txt              # Python 依赖
 ├── assets/
 │   └── ReadMe.txt                # 中文 ReadMe.txt
-├── docs/
-│   └── translation_notes.md      # 汉化实现与验证说明
 ├── imgtool_zh/
 │   ├── __init__.py
 │   ├── builder.py                # 资源/字符串修补、版本信息与 UPX 打包流程
@@ -98,8 +96,6 @@ python build.py --original "C:\path\to\IMGTool.exe" --out dist
 5. 输出 `IMGTool.exe` 与 `ReadMe.txt`。
 
 > **注意**：rcedit 必须在第 3 步之前运行。对已包含 `.zh` 节的映像再次运行 rcedit 会移动节地址，导致重定位后的字符串指针失效。
-
-更详细的技术说明见 [docs/translation_notes.md](docs/translation_notes.md)。
 
 ## 自定义翻译
 
