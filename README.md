@@ -3,6 +3,7 @@
 本仓库只包含 IMG Tool 2.0 的**简体中文本地化源码、翻译文本、中文说明与构建脚本**，不包含原版程序的源码、原版 `IMGTool.exe` 或从原版程序中提取的资源文件。构建时需要由使用者自行提供原版 `IMGTool.exe`。
 
 - 汉化署名：rad1at0rz（见“关于”窗口与版本信息）
+- 许可证：MIT（见 [LICENSE](LICENSE)）
 - 原版程序版权：GTAGarage.com（详见 [NOTICE.md](NOTICE.md)）
 
 ## 汉化内容
@@ -44,6 +45,7 @@
 │   └── translations.py           # 全部汉化文本与版本信息
 ├── scripts/
 │   └── fetch_tools.py            # 下载 UPX / rcedit 到 .tools/（不入库）
+├── LICENSE                       # MIT 许可证
 ├── NOTICE.md                     # 版权与声明
 └── README.md
 ```
@@ -109,6 +111,15 @@ c15a2857a61d96d785eb670b35b8c77cb164d57011d13d809b9c126a877bacd0
 - 窗体布局（字体、窗口尺寸、控件位置）：编辑 `imgtool_zh/builder.py` 中的窗体汉化函数
 
 修改后重新运行 `python build.py --original ...` 即可。
+
+## 许可证
+
+除另有说明外，本仓库中由汉化作者原创的源码、文档与翻译文本采用 [MIT 许可证](LICENSE) 授权：
+
+- Copyright (c) 2026 rad1at0rz
+- SPDX-License-Identifier: `MIT`
+
+该许可证仅覆盖本仓库中原创的汉化脚本、文档与翻译内容；IMG Tool 2.0 原版程序及其原始文本、资源的版权仍归 GTAGarage.com 所有，不在本许可证授权范围内。详见 [NOTICE.md](NOTICE.md)。
 
 ## 版权与声明
 
