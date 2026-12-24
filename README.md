@@ -37,8 +37,6 @@
 └── README.md
 ```
 
-`.tools/`、`dist/`、`__pycache__/` 及任何 `.exe` 均被 `.gitignore` 忽略，不会进入版本库。
-
 ## 环境要求
 
 - Windows 10/11（x64）
