@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 本地工具（由 scripts/fetch_tools.py 下载，不入库）
+.tools/
+
+# 构建中间产物与成品（包含原版/汉化后的二进制，不入库）
+.build/
+dist/
+build/
+out/
+*.exe
+*.dll
+*.res
+*.obj
