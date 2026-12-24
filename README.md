@@ -14,19 +14,6 @@
 - Delphi/VCL 标准对话框标题、按钮与常见运行时错误信息（`RT_STRING` 资源）
 - 界面字体改为 `Microsoft YaHei UI`（`GB2312_CHARSET`），列表行高调整为 18 像素
 - 独立翻译的中文 `ReadMe.txt`
-- PE 版本信息资源（`RT_VERSION`）
-
-版本信息资源字段：
-
-| 字段 | 值 |
-| --- | --- |
-| FileDescription | IMG Tool 简体中文版 |
-| ProductName | IMG Tool |
-| CompanyName | GTAGarage.com & rad1at0rz |
-| FileVersion | 2.0.0.0 |
-| ProductVersion | 2.0.0.0 |
-| LegalCopyright | © 2005 GTAGarage.com & rad1at0rz |
-| OriginalFilename | IMGTool_zh_proto.exe |
 
 ## 目录结构
 
